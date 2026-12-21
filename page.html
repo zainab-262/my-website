@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رحلة بين الصفحات</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Tajawal', sans-serif;
+      background-color: #F8EDEB;
+      color: #4A3228;
+    }
+
+    h2 { text-align: center; margin: 0 0 25px; }
+    section { padding: 40px 30px; max-width: 1100px; margin: auto; }
+
+    
+    nav {
+      background-color: #FEC5BB;
+      padding: 10px 30px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    nav > img { width: 45px; }
+    nav span { white-space: nowrap; font-weight: 700; font-size: 1.2rem; margin-left: 15px; }
+    nav a { text-decoration: none; color: #4A3228; margin: 0 8px; }
+    nav a:hover { opacity: 0.7; }
+
+    .login-link,
+    .cart-link {
+       display: inline-flex;
+    align-items: center;
+  gap: 6px;
+}
+
+.login-link img,
+.cart-link img {
+  width: 20px;
+  height: 20px;
+}
+
+    
+    .header {
+      background-color: #FFE5D9;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .header h1 { margin: 0 0 10px; font-size: 2.2rem; }
+    .header a {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #FEC89A;
+      color: #4A3228;
+      text-decoration: none;
+      padding: 10px 30px;
+      border-radius: 6px;
+    }
+    .header a:hover { background-color: #FFD7BA; }
+
+    
+    .about { display: flex; 
+        flex-wrap: wrap; 
+        gap: 25px;
+         align-items: center; 
+        }
+
+
+    .about img {
+         width: 300px;
+         max-width: 100%; 
+         border-radius: 8px; }
+
+
+    .about div { flex: 2 1 300px;  }
+
+    
+   .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #FFE5D9;
+  border: 1px solid #E8E8E4;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.books .card img {
+  height: 280px;
+}
+
+.card h3 { margin: 10px 0 5px; }
+.price { font-weight: 700; }
+    
+    .video { text-align: center; }
+    .video iframe { width: 100%; max-width: 700px; height: 350px; border: 0; border-radius: 8px; }
+
+    
+    details {
+      background-color: #FFE5D9;
+      border: 1px solid #E8E8E4;
+      border-radius: 6px;
+      padding: 12px 15px;
+      margin-bottom: 10px;
+    }
+    summary { cursor: pointer; font-weight: 700; }
+
+    
+    footer {
+      background-color: #FEC5BB;
+      padding: 30px;
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    footer h4 { margin: 0 0 10px; }
+    footer a { display: block; color: #4A3228; text-decoration: none; margin-bottom: 5px; }
+    footer p { margin: 5px 0; }
+    .copy { background-color: #FEC5BB; text-align: center; padding: 10px; border-top: 1px solid #E8E8E4; font-size: 0.9rem; }
+
+  
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.6rem; }
+      .video iframe { height: 220px; }
+      nav a { margin: 0 5px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <img src="icons/book.png" alt="شعار الموقع">
+    <span>رحلة بين الصفحات</span>
+    <a href="#">الرئيسية</a>
+    <a href="#products">الكتب</a>
+    <a href="#services">العروض</a>
+    <a href="#about">من نحن</a>
+    <a href="#faq">الأسئلة الشائعة</a>
+    <a href="#contact">تواصل معنا</a>
+    <a href="#"> <img src="icons/shoping.png" alt=" السلة">السلة</a>
+    <a href="login.html"><img src="icons/login.png" alt="login">تسجيل الدخول</a>
+  </nav>
+
+  <header class="header">
+    <h1>رحلة بين الصفحات</h1>
+    <p>كتبك المفضلة بمكان واحد، وبأسعار حلوة</p>
+    <a href="#products">تصفحي الكتب</a>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <img src="icons/shelf.jpg" alt="عن المكتبة">
+      <div>
+        <h2>نبذة عنا</h2>
+        <p>في «رحلة بين الصفحات»، يمكن للكتاب أن ينتقل من قارئ إلى آخر ويبدأ رحلة جديدة. تضم المكتبة كتبًا جديدة وأخرى قديمة ومستعملة، وتتيح للزوّار استعارة الكتب وتبادلها. ومع تنوّع الكتب على الرفوف، يستطيع كل قارئ اكتشاف عنوان يناسبه، أو مشاركة كتاب أنهى قراءته مع شخص آخر.</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>خدماتنا</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="icons/delivery .jpg" alt="توصيل">
+          <h3>توصيل سريع</h3>
+          <p>نوصّل طلبك لباب البيت.</p>
+        </div>
+        <div class="card">
+          <img src="icons/order.jpg" alt="طلب كتاب">
+          <h3>طلب كتاب مخصوص</h3>
+          <p>مش لاقية كتابك؟ بنجيبه إلك.</p>
+        </div>
+        <div class="card">
+          <img src="icons/swap.png" alt="تبادل كتب">
+          <h3>تبادل كتب</h3>
+          <p>بدّلي كتبك القديمة بكتب جديدة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="video">
+      <h2>فيديو تعريفي</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Q_CE5pY5STY?si=fu3DmI5TFO0ez0Rp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </section>
+
+    <section id="products">
+      <h2>منتجاتنا</h2>
+      <div class="grid books">
+        <div class="card"><img src="icons/book1.webp" alt="كتاب ارني انظر اليك"><h3>أرني انظر إليك</h3><p class="price">15 ₪</p></div>
+        <div class="card"><img src="icons/book2.webp" alt="كتاب  رسائل من القران"><h3>رسائل من القرآن</h3><p class="price">20₪</p></div>
+        <div class="card"><img src="icons/book3.webp" alt="كتاب ارض زيكولا"><h3>أرض زيكولا</h3><p class="price">20 ₪</p></div>
+        <div class="card"><img src="icons/book4.png" alt="كتاب ابن تيمية"><h3>ابن تيمية</h3><p class="price">35 ₪</p></div>
+        <div class="card"><img src="icons/book5.png" alt="كتاب القبعة الطائرة"><h3>القبعة الطائرة</h3><p class="price">25 ₪</p></div>
+        <div class="card"><img src="icons/book6.png" alt="كتاب فتاة طيبة بعداد الموتى"><h3>فتاة طيبة في عداد الموتى</h3><p class="price">22 ₪</p></div>
+        <div class="card"><img src="icons/book7.png" alt="كتاب فن اللامبالاة"><h3>فن اللامبالاة</h3><p class="price">10 ₪</p></div>
+        <div class="card"><img src="icons/book8.png" alt="كتاب ان تبقى"><h3>أن تبقى</h3><p class="price">18 ₪</p></div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>الأسئلة الشائعة</h2>
+      <details>
+        <summary>كم مدة التوصيل؟</summary>
+        <p>من 2 إلى 4 أيام عمل.</p>
+      </details>
+      <details>
+        <summary>شو طرق الدفع؟</summary>
+        <p>الدفع عند الاستلام.</p>
+      </details>
+      <details>
+        <summary>بقدر أرجّع الكتاب؟</summary>
+        <p>أكيد، خلال 3 أيام من الاستلام.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div>
+      <h4>تواصل معنا</h4>
+      <p>العنوان: الخليل</p>
+      <p>الهاتف: 059-0000000</p>
+      <p>الإيميل: info@example.com</p>
+    </div>
+    <div>
+      <h4>روابط مفيدة</h4>
+      <a href="#about">من نحن</a>
+      <a href="#products">الكتب</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </div>
+    <div>
+      <h4>تابعينا</h4>
+      <a href="#">فيسبوك</a>
+      <a href="#">انستغرام</a>
+      <a href="#">واتساب</a>
+    </div>
+  </footer>
+  <div class="copy">جميع الحقوق محفوظة © رحلة بين الصفحات | Icons by Flaticon</div>
+
+</body>
+</html>
